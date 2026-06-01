@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+/* The VENUE — brand palette */
+@theme {
+  --font-sans: 'Outfit', system-ui, sans-serif;
+
+  --color-mocha: #3c2415;
+  --color-mocha-deep: #2a1810;
+  --color-latte: #f7f3ed;
+  --color-hazelnut: #ede6da;
+  --color-almond: #c9a96e;
+  --color-almond-light: #dcc9a3;
+  --color-almond-dark: #a8844a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-latte font-sans text-mocha antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    @apply bg-almond/40 text-mocha-deep;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
